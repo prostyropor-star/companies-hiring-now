@@ -1,4 +1,4 @@
-# Companies hiring now (November 2026)
+# Companies hiring now (December 2026)
 
 Which companies are actively hiring right now, by role, country and city. Data comes straight from company career sites (Greenhouse, Lever, Ashby, Workable and similar ATS boards), not job aggregators. Refreshed monthly.
 
@@ -7,21 +7,24 @@ Which companies are actively hiring right now, by role, country and city. Data c
 ## By role
 | Role | Companies hiring | Page |
 |---|---|---|
-| Sales & BD | 488 | [sales](https://prostyropor-star.github.io/companies-hiring-now/sales.html) |
-| DevOps / SRE / Platform | 498 | [devops](https://prostyropor-star.github.io/companies-hiring-now/devops.html) |
-| Data & ML engineering | 468 | [data](https://prostyropor-star.github.io/companies-hiring-now/data.html) |
-| Security | 310 | [security](https://prostyropor-star.github.io/companies-hiring-now/security.html) |
-| Marketing & growth | 340 | [marketing](https://prostyropor-star.github.io/companies-hiring-now/marketing.html) |
-| Recruiting / Talent | 245 | [recruiting](https://prostyropor-star.github.io/companies-hiring-now/recruiting.html) |
-| AI / ML | 670 | [ai](https://prostyropor-star.github.io/companies-hiring-now/ai.html) |
+| Sales & BD | 1,873 | [sales](https://prostyropor-star.github.io/companies-hiring-now/sales.html) |
+| DevOps / SRE / Platform | 702 | [devops](https://prostyropor-star.github.io/companies-hiring-now/devops.html) |
+| Data & ML engineering | 701 | [data](https://prostyropor-star.github.io/companies-hiring-now/data.html) |
+| Security | 373 | [security](https://prostyropor-star.github.io/companies-hiring-now/security.html) |
+| Marketing & growth | 551 | [marketing](https://prostyropor-star.github.io/companies-hiring-now/marketing.html) |
+| Recruiting / Talent | 267 | [recruiting](https://prostyropor-star.github.io/companies-hiring-now/recruiting.html) |
+| AI / ML | 746 | [ai](https://prostyropor-star.github.io/companies-hiring-now/ai.html) |
+| Software engineering | 1,406 | [software](https://prostyropor-star.github.io/companies-hiring-now/software.html) |
+| SDRs & BDRs | 308 | [sdr](https://prostyropor-star.github.io/companies-hiring-now/sdr.html) |
+| Customer success & support | 526 | [cs](https://prostyropor-star.github.io/companies-hiring-now/cs.html) |
 
 ## By country
-- [United States](https://prostyropor-star.github.io/companies-hiring-now/us.html): 2,956 companies
-- [United Kingdom](https://prostyropor-star.github.io/companies-hiring-now/uk.html): 825 companies
-- [Germany / DACH](https://prostyropor-star.github.io/companies-hiring-now/germany.html): 765 companies
+- [United States](https://prostyropor-star.github.io/companies-hiring-now/us.html): 3,843 companies
+- [United Kingdom](https://prostyropor-star.github.io/companies-hiring-now/uk.html): 965 companies
+- [Germany / DACH](https://prostyropor-star.github.io/companies-hiring-now/germany.html): 1,149 companies
 - [Remote](https://prostyropor-star.github.io/companies-hiring-now/remote.html) · top 100 remote employers: [remote-companies-hiring-now](https://github.com/prostyropor-star/remote-companies-hiring-now)
 
-Top 100 lists on GitHub: [AI](https://github.com/prostyropor-star/ai-companies-hiring-now) · [Cybersecurity](https://github.com/prostyropor-star/cybersecurity-companies-hiring-now) · [DevOps](https://github.com/prostyropor-star/devops-companies-hiring-now) · [Data](https://github.com/prostyropor-star/data-companies-hiring-now)
+Top 100 lists on GitHub: [AI](https://github.com/prostyropor-star/ai-companies-hiring-now) · [Cybersecurity](https://github.com/prostyropor-star/cybersecurity-companies-hiring-now) · [DevOps](https://github.com/prostyropor-star/devops-companies-hiring-now) · [Data](https://github.com/prostyropor-star/data-companies-hiring-now) · [Sales](https://github.com/prostyropor-star/sales-companies-hiring-now) · [Marketing](https://github.com/prostyropor-star/marketing-companies-hiring-now) · [Recruiting](https://github.com/prostyropor-star/recruiting-companies-hiring-now)
 
 Run your own live search for any role: [Hiring Signals on Apify](https://apify.com/mistlike_potato/hiring-signals-companies-hiring)
 
@@ -46,7 +49,7 @@ All five top-100 lists as CSV on Kaggle: [Companies Hiring Now dataset](https://
 ## Full lists
 Each page shows the top companies. Full spreadsheets with every company, open-role counts and direct career-page links are available here:
 - [Free sample](https://prostyropor.gumroad.com/l/hcuhtt)
-- [All roles (2,349 companies)](https://prostyropor.gumroad.com/l/hzgeh) · [US](https://prostyropor.gumroad.com/l/vsamf) · [UK](https://prostyropor.gumroad.com/l/dfzrnh) · [DACH](https://prostyropor.gumroad.com/l/aauyd) · [AI](https://prostyropor.gumroad.com/l/kymfe)
+- [All roles (2,921 companies)](https://prostyropor.gumroad.com/l/hzgeh) · [US](https://prostyropor.gumroad.com/l/vsamf) · [UK](https://prostyropor.gumroad.com/l/dfzrnh) · [DACH](https://prostyropor.gumroad.com/l/aauyd) · [AI](https://prostyropor.gumroad.com/l/kymfe) · [Software](https://prostyropor.gumroad.com/l/aedhfg) · [SDR](https://prostyropor.gumroad.com/l/ksgzu) · [Customer Success](https://prostyropor.gumroad.com/l/sbwdov) · [Remote US](https://prostyropor.gumroad.com/l/nsuoiv)
 
 ## Method
 Public job postings collected from company-hosted ATS job boards. Duplicates, staffing agencies, and outlier boards (e.g. single companies posting hundreds of near-identical listings) are excluded. Counts reflect open roles at collection time.
