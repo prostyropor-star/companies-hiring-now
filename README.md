@@ -46,6 +46,8 @@ All five top-100 lists as CSV on Kaggle: [Companies Hiring Now dataset](https://
 - **Recruiters & agencies:** find companies with active hiring demand.
 - **B2B sales:** hiring is a strong buying signal; target companies that are growing.
 
+**Free:** [Who Is Hiring? December 2026 report](https://prostyropor.gumroad.com/l/tixof): top 10 companies hiring for AI, software, SDR, customer success and security.
+
 ## Full lists
 Each page shows the top companies. Full spreadsheets with every company, open-role counts and direct career-page links are available here:
 - [Free sample](https://prostyropor.gumroad.com/l/hcuhtt)
