@@ -65,6 +65,8 @@ Each page shows the top companies. Full spreadsheets with every company, open-ro
 
 - [Companies hiring by role (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/companies-hiring-by-role-dec-2026): top 25 x 10 role families ([CSV](data/roles-top-hiring-companies-dec-2026.csv))
 
+- [Companies hiring in 16 US cities (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/companies-hiring-in-16-us-cities-dec-2026): top 20 x New York, SF, Seattle, Boston, Chicago, Austin and more ([CSV](data/us-cities-top-hiring-companies-dec-2026.csv))
+
 December offer: code **DEC20** takes 20% off any full list.
 
 ## Method
