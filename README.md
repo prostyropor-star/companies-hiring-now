@@ -54,6 +54,7 @@ Each page shows the top companies. Full spreadsheets with every company, open-ro
 - [All roles (2,921 companies)](https://prostyropor.gumroad.com/l/hzgeh) · [US](https://prostyropor.gumroad.com/l/vsamf) · [UK](https://prostyropor.gumroad.com/l/dfzrnh) · [DACH](https://prostyropor.gumroad.com/l/aauyd) · [AI](https://prostyropor.gumroad.com/l/kymfe) · [Software](https://prostyropor.gumroad.com/l/aedhfg) · [SDR](https://prostyropor.gumroad.com/l/ksgzu) · [Customer Success](https://prostyropor.gumroad.com/l/sbwdov) · [Remote US](https://prostyropor.gumroad.com/l/nsuoiv)
 
 ## Open datasets (free, Kaggle)
+- [Companies hiring AI & ML engineers (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/companies-hiring-ai-and-ml-engineers-dec-2026): top 150 by open AI/ML roles
 - [Top hiring companies: US, UK, Germany (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/top-hiring-companies-us-uk-germany-dec-2026): top 100 employers per country by open roles
 - [Companies hiring software engineers (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/companies-hiring-software-engineers-dec-2026): 300 companies
 
