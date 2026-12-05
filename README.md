@@ -63,6 +63,8 @@ Each page shows the top companies. Full spreadsheets with every company, open-ro
 - [Hiring companies Canada, Australia, India (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/hiring-companies-canada-australia-india-dec-2026)
 - [Top hiring companies in 10 countries (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/top-hiring-companies-in-10-countries-dec-2026): Austria, Switzerland, Singapore, Brazil, Mexico and more ([CSV](data/ten-countries-top-hiring-companies-dec-2026.csv))
 
+- [Companies hiring by role (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/companies-hiring-by-role-dec-2026): top 25 x 10 role families ([CSV](data/roles-top-hiring-companies-dec-2026.csv))
+
 December offer: code **DEC20** takes 20% off any full list.
 
 ## Method
