@@ -1,0 +1,251 @@
+role,rank,company,open_roles_for_role,new_roles_30d,sample_job_title,top_location,career_site
+Sales & BD,1,Toast,114,89,"Belen, NM Strategic Cuisines Account Executiv; Bernalillo, NM Strategic Cuisines Account Exe","Sacramento, CA; Austin, TX",https://job-boards.greenhouse.io/toast
+Sales & BD,2,Stripe,114,63,"Account Executive, AI Sales; Account Executive, AI Startups - Grower",Dublin; Singapore,https://job-boards.greenhouse.io/stripe
+Sales & BD,3,EquipmentShare,108,87,Director/Senior Manager of Accounts Payable; District Sales Manager,"Columbia, MO (Headquarters); Camden, NJ (Advanced Solutions",https://job-boards.greenhouse.io/equipmentsharecom
+Sales & BD,4,ServiceNow,107,107,Cyber Enterprise Account Executive; Cyber Account Executive – Cyber Security & Ri,"Munich, DE; London, GB",https://jobs.smartrecruiters.com/servicenow
+Sales & BD,5,Cloudflare,104,73,"Account Executive Public Sector UKI Central G; Account Executive, Start Ups",Hybrid; Distributed,https://job-boards.greenhouse.io/cloudflare
+Sales & BD,6,Databricks,82,33,Account Executive - Digital Native; Account Executive - Enterprise Core,"Singapore; Seoul, South Korea",https://job-boards.greenhouse.io/databricks
+Sales & BD,7,Airwallex,76,60,"Account Executive, SME & Growth - BENELUX; Senior Account Executive, Enterprise",SG - Singapore; US - San Francisco,https://jobs.ashbyhq.com/airwallex
+Sales & BD,8,Townsquare Media,75,54,Account Executive; Business Development Representative,"Tuscaloosa, AL; St. Cloud, MN",https://job-boards.greenhouse.io/townsquaremedia
+Sales & BD,9,Rubrik Job Board,72,52,"Account Executive, Denmark; Account Executive, Finland","Tokyo, Japan; Germany, Remote",https://job-boards.greenhouse.io/rubrik
+Sales & BD,10,Samsara,72,32,"Account Executive, Commercial ( West); Account Executive - EMEA Specialist",Remote - UK; Remote - Germany,https://job-boards.greenhouse.io/samsara
+Sales & BD,11,Red Bull,70,70,Account Sales Manager; Account Sales Manager II,"Bolingbrook, IL, US; St. Louis, MO, US",https://jobs.smartrecruiters.com/RedBull
+Sales & BD,12,Delivery Hero,70,60,Sr Account Manager On Demand; Sr. Key Account Manager,"Milano, IT; Madrid, ES",https://jobs.smartrecruiters.com/deliveryhero
+Sales & BD,13,Revolution Medicines,68,6,"Director, Sales, UKI; Senior Manager, Global Inventory and Cost Acc",Remote (United States); Remote (Spain),https://job-boards.greenhouse.io/revolutionmedicines
+Sales & BD,14,Everpure,60,44,"Account Executive, Air Force; Account Executive, Cloud and Data Services-Fe","Remote, United States; Chicago, Illinois",https://job-boards.greenhouse.io/purestorage
+Sales & BD,15,Snowflake,58,45,Sales Development Representative - German Spe; Enterprise Account Executive (Telco),US-CA-Menlo Park; GB-London,https://jobs.ashbyhq.com/snowflake
+Sales & BD,16,Hearst,58,16,Account Executive; Account Executive - OTT Sales,"New York, NY, United States; Dallas, TX, United States",https://job-boards.greenhouse.io/hearst
+Sales & BD,17,Braze,55,40,"Account Executive, Enterprise; Account Executive, Enterprise - Financial Ser",Austin; Chicago,https://job-boards.greenhouse.io/braze
+Sales & BD,18,RR Donnelley,53,21,Senior Office Services Account Manager; Sales Associate Development Program (Chanhass,"Chicago, IL, US; Houston, TX, US",https://jobs.smartrecruiters.com/rrdonnelley
+Sales & BD,19,TransPerfect,52,33,Sales Account Executive; Account Executive,"New York City, New York, Unite; Paris, Île-de-France, France",https://transperfect.recruitee.com
+Sales & BD,20,CarOnSale,52,0,Inside Sales Manager - Frankreich (m/w/d); Regional Sales Director (m/w/d) – Vertriebsle,"Berlin, Germany; Düsseldorf, Germany",https://job-boards.greenhouse.io/caronsale
+Sales & BD,21,GitLab,48,19,"Business Development Representative, Australi; Business Development Representative, German S","Remote, United States; Remote, Australia",https://job-boards.greenhouse.io/gitlab
+Sales & BD,22,Zscaler,47,29,Account Executive; Account Executive - Commercial,"Tokyo, JPN; Remote - USA",https://job-boards.greenhouse.io/zscaler
+Sales & BD,23,Zenas BioPharma,45,45,"Regional Account Manager - Albany, NY; Regional Account Manager - Atlanta, GA","Albany, NY; Atlanta, GA",https://job-boards.greenhouse.io/zenasbio
+Sales & BD,24,Horizon3 AI,45,29,"Enterprise Account Executive, Spain - Catalon; Sales Development Representative, Chicago","US, Remote; Chicago, Illinois",https://jobs.ashbyhq.com/horizon3ai
+Sales & BD,25,Datadog,45,27,Commercial Account Executive - France; Commercial Account Executive - Israel,"Amsterdam, The Netherlands; Du; Singapore, Singapore",https://job-boards.greenhouse.io/datadog
+SDR / BDR,1,RR Donnelley,46,17,"Sales Associate Development Program (Chanhass; Sales Associate Development Program (Smyrna,","Chicago, IL, US; Charlotte, NC, US",https://jobs.smartrecruiters.com/rrdonnelley
+SDR / BDR,2,Connecteam,18,10,Expansion SDR - XDR; Sales Development Representative,"North Carolina, United States; South Carolina, United States",https://job-boards.greenhouse.io/connecteam
+SDR / BDR,3,Airwallex,15,8,"Sales Development Representative, SME & Growt; Manager, Sales Development, SME & Growth",SG - Singapore; CA - Toronto,https://jobs.ashbyhq.com/airwallex
+SDR / BDR,4,Snowflake,12,11,"Sales Development Representative - German Spe; Sales Development Representative, Observabili",US-CA-Menlo Park; GB-London,https://jobs.ashbyhq.com/snowflake
+SDR / BDR,5,Clera,11,11,Business Development Representative; Founding BDR/SDR,Berlin; Munich,https://jobs.ashbyhq.com/clera
+SDR / BDR,6,Teya,11,10,Business Development Representative; Business Development Representative - Lisboa,Prague; Lisbon,https://jobs.ashbyhq.com/teya
+SDR / BDR,7,Ayming,11,10,Business Development Representative (m/w/d); Dołącz do naszej bazy talentów: Sales Develop,"Lisboa, Lisboa, PT; Düsseldorf, NRW, DE",https://jobs.smartrecruiters.com/Ayming
+SDR / BDR,8,Compass,10,8,Associate Sales Development Representative; Business Development Representative,"Houston; Alpharetta, Georgia, United St",https://job-boards.greenhouse.io/urbancompass
+SDR / BDR,9,Perk,10,7,Sales Development Representative UKI; SDR Growth Markets - Italian Speakers,Barcelona,https://jobs.ashbyhq.com/perk
+SDR / BDR,10,Checkout.com,10,5,Business Development Representative; Business Development Representative - German,Amsterdam; Barcelona,https://jobs.ashbyhq.com/checkout.com
+SDR / BDR,11,Stripe,9,6,"Manager, Sales Development; Manager, Sales Development (Japan)",Dublin; Singapore,https://job-boards.greenhouse.io/stripe
+SDR / BDR,12,LinkedIn,9,6,"Sales Development Representative; Sales Development Representative, Talent Solu","Dublin, County Dublin, IE; Bengaluru, KA, IN",https://jobs.smartrecruiters.com/linkedin3
+SDR / BDR,13,ServiceNow,8,8,Business Development Representative (Native/F; Business Development Representative,"Dublin, IE; Boston, Massachusetts, US",https://jobs.smartrecruiters.com/servicenow
+SDR / BDR,14,TransPerfect,8,4,"Subject Matter Expert - Task Creator (Sales, ; SME Task Creator – Sales, Account Management","Remote job; Paris, Île-de-France, France",https://transperfect.recruitee.com
+SDR / BDR,15,fonio,7,6,Sales Development Representative (Dutch); Sales Development Representative (German-spea,Barcelona; Vienna,https://jobs.ashbyhq.com/fonio
+SDR / BDR,16,Cloudflare,7,5,Business Development Representative; Business Development Representative - Korea,Hybrid,https://job-boards.greenhouse.io/cloudflare
+SDR / BDR,17,Veeam Software,7,5,"Sales Development Representative; Senior Sales Development Representative, with","San Jose, Costa Rica; Kuala Lumpur, Malaysia",https://job-boards.greenhouse.io/veeamsoftware
+SDR / BDR,18,AlphaSense,7,5,Sales Development Representative; Sales Development Representative (German Spea,"London, Greater London, Englan; Singapore, Central, Singapore",https://job-boards.greenhouse.io/alphasense
+SDR / BDR,19,MinIO,7,5,Business Development Representative; Business Development Representative - Commerc,"Remote, France; Remote, US Central",https://job-boards.greenhouse.io/minio
+SDR / BDR,20,Chainguard,7,4,"Business Development Representative, Middle E; Business Development Representative, Singapor",Europe - Remote; Singapore - Remote,https://job-boards.greenhouse.io/chainguard
+SDR / BDR,21,Wix,7,2,Sales Development Representative (SDR) - Base; Business Development Representative (日本担当),"Tokyo, JP; New York, US",https://jobs.smartrecruiters.com/Wix2
+SDR / BDR,22,"Aircall.io, Inc.",7,2,"Business Development Rep (BDR) - UKI Market; Business Development Representative (BDR), DA",Berlin Office; Paris Office,https://job-boards.greenhouse.io/aircallioinc
+SDR / BDR,23,Vonage,6,6,Outbound Sales Development Representative (AP; Sales Development Representative (API / CPaaS,"Atlanta, Georgia, United State; Warsaw, Poland",https://job-boards.greenhouse.io/vonage
+SDR / BDR,24,Datadog,6,5,"Manager, Sales Development; Sales Development Representative - Summer 202","Boston, Massachusetts, USA; Tokyo, Japan",https://job-boards.greenhouse.io/datadog
+SDR / BDR,25,"Lightspeed Commerce, Inc.",6,5,Outbound Sales Development Representative - C; Outbound Sales Development Representative - V,Montreal; Calgary,https://jobs.ashbyhq.com/lightspeedhq
+Customer Success,1,NielsenIQ,31,26,"Manager, Customer Success - SA&I - Sensory Pr; Customer Success Executive","Pune, MH, IN; Kuala Lumpur Eco City, MY",https://jobs.smartrecruiters.com/nielseniq
+Customer Success,2,Harvey,26,19,"Majors Customer Success Manager (Asset Manage; Customer Success Manager, Enterprise, EMEA",New York; London,https://jobs.ashbyhq.com/harvey
+Customer Success,3,MSX International,25,9,Automotive Technical Support Engineer – Frenc; Automotive Technical Support & Capability Dev,"Budapest, HU; Frankfurt, DE",https://jobs.smartrecruiters.com/msxinternational
+Customer Success,4,SpaceX,20,2,"Customer Success Strategy & Operations Manage; Manager, Starlink Customer Success (Americas)","Redmond, WA; Bastrop, TX",https://job-boards.greenhouse.io/spacex
+Customer Success,5,Samsara,18,15,Customer Success Account Manager - Basic; Customer Success Account Manager - Digital,Remote - UK; Remote - US,https://job-boards.greenhouse.io/samsara
+Customer Success,6,GitLab,16,10,"Customer Success Architect; Customer Success Architect, Australia","Remote, United States; Remote, Australia",https://job-boards.greenhouse.io/gitlab
+Customer Success,7,sungrow-emea,16,10,Customer Success Manager - Austria; Customer Success Manager - Baltics,Austria - Vienna; Lithuania - Vilnius,https://sungrow-emea.jobs.personio.com
+Customer Success,8,SentinelOne,16,6,Deployment Customer Success Manager; Deployment Customer Success Manager (Implemen,"Czech Republic; Brno, South Moravian, Czech Re",https://job-boards.greenhouse.io/sentinellabs
+Customer Success,9,Tieto,14,14,Service Desk Engineer (Fraud Prevention & Tel; Junior Service Desk Engineer (Fraud Preventio,"Lviv, Lviv Oblast, UA; Kyiv, Kyiv city, UA",https://jobs.smartrecruiters.com/Tieto2
+Customer Success,10,BETSOL,14,12,Customer Support Executive; IT Support Engineer - NJ/NY,"Bengaluru, KA, IN; New York, NY, US",https://jobs.smartrecruiters.com/betsol
+Customer Success,11,Braze,14,5,"Customer Success Platform Administrator; Manager, Customer Success",San Francisco; Austin,https://job-boards.greenhouse.io/braze
+Customer Success,12,ASM,13,9,"Director, Technical Support; Engineer II, Global Product Support",Singapore; Taiwan > Hsinchu; Taiwan > Kao,https://job-boards.greenhouse.io/asm
+Customer Success,13,Anduril Industries,12,5,"Mechanical Engineer, Maritime Support Systems; Mechanical Engineer, Support Systems","Costa Mesa, California, United; Perth, Western Australia, Aust",https://job-boards.greenhouse.io/andurilindustries
+Customer Success,14,Matrix42,12,0,Customer Success Manager Digital - Finland (m; Customer Success Manager Digital - France (m/,Espoo Hybrid; Paris (Hybrid),https://matrix42.jobs.personio.com
+Customer Success,15,Chainguard,11,7,"Customer Success Manager, Commercial; Customer Success Manager, Enterprise - Centra",United States - Remote; United Kingdom - Remote,https://job-boards.greenhouse.io/chainguard
+Customer Success,16,Sutherland,10,8,Technical Support Representative L1 - Advance; Technical Support Engineer L1,"Bogotá, //BOGOTA, CO; Sofia, Sofia City Province, Bu",https://jobs.smartrecruiters.com/sutherland
+Customer Success,17,Check Point Software Technologies,10,8,"Customer Success Manager; Growth Customer Success Manager, Exposure Man","Tel Aviv-Yafo, Tel Aviv Distri; Singapore, SG",https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2
+Customer Success,18,Cato Networks,10,6,Customer Success Manager; Customer Success Manager - Belgium,"Prague, Czech Republic; London, England, United Kingdo",https://job-boards.greenhouse.io/catonetworks
+Customer Success,19,Sigma Computing,10,3,"AVP, Commercial and Scale Customer Success; Commercial Customer Success Manager - NY","New York City, NY; San Francisco, CA",https://job-boards.greenhouse.io/sigmacomputing
+Customer Success,20,Wise,9,7,Customer Support Team Lead (Spanish - Night S; French Speaking Customer Support Team Lead (N,"São Paulo, BR; Tallinn, EE",https://jobs.smartrecruiters.com/Wise
+Customer Success,21,AvePoint,9,5,Customer Success Engineer - English/French Bi; Customer Success Manager,"Richmond, Virginia, United Sta; Jersey City, NJ, United States",https://job-boards.greenhouse.io/avepoint
+Customer Success,22,NCS,9,0,#EG IT Support Engineer; Infrastructure / System Support Engineer,"Singapore, SG; Singapore, sg-01, SG",https://jobs.smartrecruiters.com/NCS3
+Customer Success,23,ServiceNow,8,8,Sr. Customer Success Executive; Technical Support Engineer - Moveworks,"San Diego, California, US; Addison, Texas, US",https://jobs.smartrecruiters.com/servicenow
+Customer Success,24,Contentful,8,8,"Customer Success Manager; Customer Success Manager, LATAM","New York, New York, United Sta; Denver, Colorado, United State",https://job-boards.greenhouse.io/contentful
+Customer Success,25,IFS,8,7,Observability Support Engineer - Trust & Inte; Principal Customer Success Manager,"Itasca, Illinois, US; Colombo, Western Province, LK",https://jobs.smartrecruiters.com/ifs1
+Marketing,1,Renesas Electronics,20,20,Senior Staff Product Marketing Specialist; Sr. Product Marketing Engineer - Automotive G,"San Jose, CALIFORNIA, US; Lviv, UA",https://jobs.smartrecruiters.com/renesaselectronics
+Marketing,2,Red Bull,19,19,Trade Marketing Manager (10m FTC); Sales and Marketing Territory Manager (Musket,"Santa Monica, CA, US; Sydney, NSW, AU",https://jobs.smartrecruiters.com/RedBull
+Marketing,3,LinkedIn,19,18,"Sr. Manager, Marketing Science; Senior Content Marketing Manager","Dublin, D, IE; Sunnyvale, CA, US",https://jobs.smartrecruiters.com/linkedin3
+Marketing,4,Brex,17,10,"Customer Marketing Manager; Director, Performance Marketing","San Francisco, California, Uni; New York, New York, United Sta",https://job-boards.greenhouse.io/brex
+Marketing,5,MaintainX,16,4,Product Marketing Manager; Field Marketing Manager,San Francisco; Montreal,https://jobs.ashbyhq.com/maintainx
+Marketing,6,OpenAI,15,15,"Growth Product Marketing Manager; Product Marketing Lead, Healthcare & Life Sci","San Francisco; Dublin, Ireland",https://jobs.ashbyhq.com/openai
+Marketing,7,Rose Roofing & Restoration,15,0,Field Marketing Representative; Field Marketing Representative – Storm Restor,"Monroeville, PA; Lancaster, PA",https://rose-roofing-restoration.breezy.hr
+Marketing,8,Intuitive,13,9,"Marketing Automation Manager; Sr. Group Manager, Marketing Communications","Sunnyvale, CA, US; San Jose, CA, US",https://jobs.smartrecruiters.com/intuitive
+Marketing,9,Horizon3 AI,13,7,"Director, Product Marketing, Proactive Offens; Field Marketing Manager, Japan","US, Remote; San Francisco, California",https://jobs.ashbyhq.com/horizon3ai
+Marketing,10,SKELAR,13,7,Trainee/Junior Creative Marketing Manager - H; Growth Marketing Manager - Spirio,"Ukraine, Remote; Warsaw",https://jobs.ashbyhq.com/skelar
+Marketing,11,Navan,13,5,"Director, Field Marketing EMEA; Field Marketing Manager","London, UK; Austin, TX",https://job-boards.greenhouse.io/tripactions
+Marketing,12,MongoDB,12,10,Field Marketing Lead; Growth Marketing Lead,"Dublin, Ireland; United States",https://job-boards.greenhouse.io/mongodb
+Marketing,13,Evolve Digital GmbH,12,8,Google Ads/ SEA Marketing Manager (m/w/d) · R; Marketing Manager Google Ads – AI-First Perfo,Homeoffice,https://evolvedigital.recruitee.com
+Marketing,14,"Optery, Inc.",12,4,Senior ABM & Demand Generation Manager; Lifecycle Marketing Manager,United States; Brazil,https://jobs.ashbyhq.com/optery
+Marketing,15,Delivery Hero,11,10,"Manager, Performance Marketing (SEM); Growth and Marketing Lead Ukraine","Singapore, SG; Warsaw, Masovian Voivodeship,",https://jobs.smartrecruiters.com/deliveryhero
+Marketing,16,Veeva Systems,11,8,Associate Director of Field Marketing - Quali; Associate Manager - Field Marketing,Massachusetts - Boston; Texas - Austin,https://jobs.lever.co/veeva
+Marketing,17,Binance,11,7,Binance Accelerator Program - CIS Growth Mark; Binance Accelerator Program - Growth Marketin,Kazakhstan; Vietnam,https://job-boards.greenhouse.io/binance
+Marketing,18,Serval,11,7,"Senior Strategic Field Marketing Manager, Wes; Content Marketing Manager",San Francisco; New York,https://jobs.ashbyhq.com/serval
+Marketing,19,Viral Nation Inc.,11,6,"Account Manager, Influencer Marketing; Associate Director, Performance Marketing",United States; Canada,https://job-boards.greenhouse.io/viralnation
+Marketing,20,Miratech,11,5,"Growth Marketing Director; Director, Product Marketing","London, GB; Alberta, CA",https://jobs.smartrecruiters.com/miratech1
+Marketing,21,Airwallex,11,4,"Product Marketing Manager, Business Accounts; Manager, Performance Marketing, Ad Tech & Mea",US - San Francisco; UK - London,https://jobs.ashbyhq.com/airwallex
+Marketing,22,HelloFresh,10,7,"Fast Stream Growth Marketing Programme (all g; Growth Marketing Manager, Reactivations & Ref","New York, NY, United States; Toronto, Ontario, Canada",https://job-boards.greenhouse.io/hellofresh
+Marketing,23,Clifford Chance,10,6,Business Development & Marketing Executive Ma; Business Development & Marketing Manager (m/f,"London, GB; Frankfurt am Main, DE",https://jobs.smartrecruiters.com/CliffordChance
+Marketing,24,Stripe,10,5,"Demand Generation Manager, Startups, APAC; Manager, Marketing Analytics",US Remote; Singapore,https://job-boards.greenhouse.io/stripe
+Marketing,25,OpenTable,10,2,"Marketing Manager, Diner Marketing (Temp) (Hy; Marketing Manager - International B2B","London, United Kingdom; Toronto, Canada",https://job-boards.greenhouse.io/opentable
+DevOps / SRE,1,SpaceX,100,91,"Electrical Engineer, Data Center Infrastructu; Electrical Reliability Engineer, Data Center","Palo Alto, CA; Bastrop, TX",https://job-boards.greenhouse.io/spacex
+DevOps / SRE,2,Miratech,55,51,Senior Programmable Voice Engineer (CX Platfo; Senior JAVA Voice Engineer (CX Platform),"Ireland, IE; Toronto, ON, CA",https://jobs.smartrecruiters.com/miratech1
+DevOps / SRE,3,Elastic,42,26,Principal Software Engineer - Global UX - App; Principal Software Engineer I - Platform Bill,United States; Greece,https://job-boards.greenhouse.io/elastic
+DevOps / SRE,4,Devoteam,41,24,Cloud DevOps Engineer Azure - H/F; Google Cloud AI Engineer,"Lisboa, Lisboa, PT; Levallois-Perret, IDF, FR",https://jobs.smartrecruiters.com/devoteam
+DevOps / SRE,5,SAP IT Business Systeme,35,35,Platform Engineer; Senior Platform Engineering Specialist,"Sofia, BG; Budapest, HU",https://jobs.smartrecruiters.com/SAPITBusinessSysteme
+DevOps / SRE,6,Accenture Federal Services,32,19,Azure Cloud Engineer; Cleared DevOps Engineer,"Washington, DC; Chantilly, VA",https://job-boards.greenhouse.io/accenturefederalservices
+DevOps / SRE,7,SentinelOne,27,12,"Director, Software Engineering, Agent Platfor; Engineering Manager - Prompt Security Cloud","Czech Republic; Brno, South Moravian, Czech Re",https://job-boards.greenhouse.io/sentinellabs
+DevOps / SRE,8,Inetum,26,17,Senior Platform Engineer | B; Lead Tech SRE H/F,"Lisbon, Lisbon, PT; Warsaw, Masovian Voivodeship,",https://jobs.smartrecruiters.com/inetum2
+DevOps / SRE,9,Anduril Industries,23,9,"Classified Cloud & Platform Engineer; DevOps Engineer, Radar","Costa Mesa, California, United; Washington, District of Columb",https://job-boards.greenhouse.io/andurilindustries
+DevOps / SRE,10,IFS,22,19,Lead Software Engineer – Industrial Sustainab; Lead Software Engineer - Agentic Industrial E,"London, England, GB; Staines-upon-Thames, England,",https://jobs.smartrecruiters.com/ifs1
+DevOps / SRE,11,Airwallex,22,10,"Senior Software Engineer, Machine Learning Pl; Senior Software Engineer - Financial Platform",SG - Singapore; US - Seattle,https://jobs.ashbyhq.com/airwallex
+DevOps / SRE,12,Wayve,22,3,"Senior Software Engineer - Runtime Platform, ; Software Engineer, Embedded Automotive Platfo","London, United Kingdom; Sunnyvale, California USA",https://jobs.ashbyhq.com/wayve
+DevOps / SRE,13,Mirantis,21,19,AI Infrastructure & Platform Operations Engin; Senior Software Engineer (Golang/Kubernetes),"Poznań, Greater Poland Voivode; Barcelona, CT, ES",https://jobs.smartrecruiters.com/mirantis
+DevOps / SRE,14,Bitdeer Technologies Group,20,20,AI & Cloud Infra Software Engineer (Fresh Gra; AI infrastructure Engineer - Norway,"San Jose, CA; Singapore, SG",https://bitdeer.breezy.hr
+DevOps / SRE,15,ClickHouse,20,14,Senior Software Engineer - Cloud Infrastructu; Senior Software Engineer - Cloud Infrastructu,United States; Canada,https://jobs.ashbyhq.com/clickhouse
+DevOps / SRE,16,LinkedIn,20,13,"Senior Staff Software Engineer, Systems Infra; Staff Software Engineer, Systems Infrastructu","Mountain View, CA, US; Bengaluru, KA, IN",https://jobs.smartrecruiters.com/linkedin3
+DevOps / SRE,17,Okta,19,10,"Senior Full-Stack Engineer, Builder Platform; Senior Manager, Site Reliability Engineering","Toronto, Ontario, Canada; Bengaluru, India",https://job-boards.greenhouse.io/okta
+DevOps / SRE,18,Encora,17,11,AI SRE Engineer; Mid DevOps Engineer,Costa Rica; Peru,https://job-boards.greenhouse.io/encora10
+DevOps / SRE,19,Zscaler,17,9,Escalation Engineer - Cloud; Manager – AI & Data Platform Engineering,"Bangalore, IND; Remote - USA; Santa Clara, Cal",https://job-boards.greenhouse.io/zscaler
+DevOps / SRE,20,Sopra Steria,16,16,Lead Platform Security Engineer (AI); Infrastructure Engineer (Linux + VTOM) with F,"Katowice, PL; Toulouse, Occitanie, FR",https://jobs.smartrecruiters.com/SopraSteria1
+DevOps / SRE,21,ServiceNow,16,16,Software Engineer (Go & Kubernetes); Senior DevOps Engineer - Flow,"Santa Clara, CALIFORNIA, US; Mountain View, CALIFORNIA, US",https://jobs.smartrecruiters.com/servicenow
+DevOps / SRE,22,Crusoe,16,11,"Senior Cloud Support Engineer - Managed Infer; Staff Software Engineer, Data Platform","San Francisco, CA - US; Denver, CO - US",https://jobs.ashbyhq.com/crusoe
+DevOps / SRE,23,Grab,16,9,"Lead Software Engineer, Backend - Business Pl; Principal Infrastructure Engineer, Cloud Infr","Singapore, SG; Petaling Jaya, MY",https://jobs.smartrecruiters.com/grab
+DevOps / SRE,24,N-iX,16,8,DevOps Tech Lead; Senior DevOps Azure Engineer,Ukraine; Poland,https://job-boards.greenhouse.io/nix
+DevOps / SRE,25,NCS,16,6,"Associate Engineer / Engineer (Network, Secur; Cloud Engineer","Singapore, SG",https://jobs.smartrecruiters.com/NCS3
+Data & ML engineering,1,NielsenIQ,36,29,Data Operations Analyst (Thai Speaker); Lead Data Scientist,"Warsaw, 30, PL; Kuala Lumpur, 14, MY",https://jobs.smartrecruiters.com/nielseniq
+Data & ML engineering,2,Tieto,35,19,Senior Machine Learning Engineer - ML Pipelin; Tech Lead – Data Platform,"Sofia, BG; Veliko Tarnovo, Veliko Tarnovo",https://jobs.smartrecruiters.com/Tieto2
+Data & ML engineering,3,Grab,33,18,Senior Principal Machine Learning Engineer (F; Senior Data Engineer,"Singapore, SG; Petaling Jaya, MY",https://jobs.smartrecruiters.com/grab
+Data & ML engineering,4,SAP IT Business Systeme,32,32,Senior Machine Learning Engineer; Machine Learning Engineer Specialist,"Brno, CZ; Palo Alto, CALIFORNIA, US",https://jobs.smartrecruiters.com/SAPITBusinessSysteme
+Data & ML engineering,5,Sia,32,29,Final year internship - Data Scientist & AI C; Data Analyst Manager,"Paris, IDF, FR; Brussels, BE",https://jobs.smartrecruiters.com/sia
+Data & ML engineering,6,Wayve,32,3,"Staff Machine Learning Engineer, Data Curatio; Data Scientist, Data Quality & Provenance","Sunnyvale, California USA; London, United Kingdom",https://jobs.ashbyhq.com/wayve
+Data & ML engineering,7,SpaceX,30,24,"Analytics Engineer (X); Automation & Controls Engineer, Data Center F","Palo Alto, CA; Memphis, TN",https://job-boards.greenhouse.io/spacex
+Data & ML engineering,8,Inetum,29,23,Data Warehouse / Data Engineer; Data Engineer (DataStage),"Lisbon, Lisbon, PT; Warsaw, Masovian Voivodeship,",https://jobs.smartrecruiters.com/inetum2
+Data & ML engineering,9,Roblox,25,14,[2027] Data Scientist - PhD Early Career - Sa; [2027] Data Scientist - PhD Intern,"San Mateo, CA, United States; Chicago, Illinois, United Stat",https://job-boards.greenhouse.io/roblox
+Data & ML engineering,10,Endava,24,22,Data Scientist (Snowflake); Data Architect/Data Engineering Lead,"Córdoba, Cordoba, AR; Rosario, Santa Fe, AR",https://jobs.smartrecruiters.com/endava
+Data & ML engineering,11,Talan,24,17,Stage de fin d'études - Consultant Data Engin; Data Engineer Cloud GCP / AWS (H/F),"Aix-en-Provence, Provence-Alpe; Paris, IDF, FR",https://jobs.smartrecruiters.com/talan
+Data & ML engineering,12,Experian,23,15,Expert Data Protection Engineer; Lead Data Scientist,"Sofia, BG; United States, UNITED STATES,",https://jobs.smartrecruiters.com/experian
+Data & ML engineering,13,Ramboll,23,14,Data & Analytics Engineer; Lead Engineer- Plumbing & Fire Protection - D,"Chennai, IN; København S, DK",https://jobs.smartrecruiters.com/ramboll3
+Data & ML engineering,14,Capco,22,19,AI Integration Engineer – Market Data & Entit; AWS Data Engineer,India - Bengaluru; Canada - Toronto,https://job-boards.greenhouse.io/capco
+Data & ML engineering,15,Devoteam,22,15,Cloud Data Engineer (Azure or AWS or GCP) – D; Senior Data Scientist H/F,"Marcq-en-Barœul, Hauts-de-Fran; Lyon, Auvergne-Rhône-Alpes, FR",https://jobs.smartrecruiters.com/devoteam
+Data & ML engineering,16,Airwallex,22,12,"Senior Software Engineer, Machine Learning Pl; Staff Data Scientist, Algorithm, Growth",SG - Singapore; US - Seattle,https://jobs.ashbyhq.com/airwallex
+Data & ML engineering,17,Sopra Steria,20,20,Data Engineer - Services Public - Rouen; Data Engineer i Östersund,"Östersund, Jämtlands län, SE; Stockholm, Stockholms län, SE",https://jobs.smartrecruiters.com/SopraSteria1
+Data & ML engineering,18,Faculty,20,12,Data Scientist; Lead Machine Learning Engineer,London; Sydney,https://jobs.ashbyhq.com/faculty
+Data & ML engineering,19,Truelogic,18,18,Senior Data Engineer - Advertising; Sr. Data Scientist - Marketing Experimentatio,Mexico City; Bogota,https://jobs.ashbyhq.com/truelogic
+Data & ML engineering,20,Anduril Industries,18,9,2027 Finance Data Analyst Intern; 2027 Machine Learning Engineer Intern,"Costa Mesa, California, United; Santa Ana, California, United",https://job-boards.greenhouse.io/andurilindustries
+Data & ML engineering,21,Wise,17,14,Lead Analytics Engineer - Product; Lead Analyst - IC3 - Data Platform,"London, GB",https://jobs.smartrecruiters.com/Wise
+Data & ML engineering,22,Accenture Federal Services,17,4,AI and Data Engineer; Cloud and Database Engineer,"Chantilly, VA; Washington, DC",https://job-boards.greenhouse.io/accenturefederalservices
+Data & ML engineering,23,Fetch,17,0,"Senior Machine Learning Engineer I - Ads Plat; Staff Data Scientist, Data Products",Canada - Remote; United States - Remote,https://jobs.gem.com/fetch
+Data & ML engineering,24,NEXTON,16,16,Data Scientist / AI Engineer (Banque) H/F; Data Engineer IA Générative H/F,"Paris, IDF, FR; Lille, Hauts-de-France, FR",https://jobs.smartrecruiters.com/NEXTON
+Data & ML engineering,25,Coupang,16,11,[CFN] Staff Data Scientist (Credit Strategy); [Coupang Pay] Staff Data Analyst,"Seoul, South Korea; Singapore; Singapore, Singapor",https://job-boards.greenhouse.io/coupang
+Security,1,SpaceX,74,57,"AI Security Software Engineer (Starshield); Application Security Engineer, X Money","Palo Alto, CA; Washington, DC",https://job-boards.greenhouse.io/spacex
+Security,2,Sezzle,26,0,"Senior Security Engineer, Detection & Respons; Senior Security Engineer, Network & Zero Trus","Mexico, Remote; Serbia",https://job-boards.greenhouse.io/sezzle
+Security,3,Accenture Federal Services,24,10,Application Security Engineer; Application Security Engineer - Senior,"Washington, DC; Leesburg, VA",https://job-boards.greenhouse.io/accenturefederalservices
+Security,4,Sia,23,19,Consultant - Cybersecurity & AI Trust; Manager - Cybersecurity & AI Trust,"Paris, IDF, FR; New York, NY, US",https://jobs.smartrecruiters.com/sia
+Security,5,Anduril Industries,23,15,2027 New Grad Information Security Engineer; Cybersecurity Information System Security Man,"Costa Mesa, California, United; Washington, District of Columb",https://job-boards.greenhouse.io/andurilindustries
+Security,6,Check Point Software Technologies,20,15,Network Analyst Cyber Security Protection; AI Engineer – Next-Generation Cyber Security,"New York, NY, US; Zürich, ZH, CH",https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2
+Security,7,Mozilla,16,8,"Senior Security GRC Engineer; Senior Software Engineer, Firefox Security",Remote Belgium; Remote France,https://job-boards.greenhouse.io/mozilla
+Security,8,SentinelOne,16,4,"Engineering Manager - Prompt Security Cloud; Senior Engineering Manager, Generative AI Sec","Brno, South Moravian, Czech Re; Prague, Czech Republic",https://job-boards.greenhouse.io/sentinellabs
+Security,9,Devoteam,15,13,Microsoft Security Engineer (Entra · Sentinel; Consultor/a Sailpoint ISC (Identity Security,"Lisboa, PT; Madrid, MD, ES",https://jobs.smartrecruiters.com/devoteam
+Security,10,Coupang,14,8,"Director, Cybersecurity Audit & Continuous As; Director, Security Engineering, Taiwan","Seoul, South Korea; Taipei, Taiwan",https://job-boards.greenhouse.io/coupang
+Security,11,Anthropic,14,4,Autonomous Systems Security Engineer; Cybersecurity Sales Specialist,"Remote-Friendly (Travel Requir; San Francisco, CA",https://job-boards.greenhouse.io/anthropic
+Security,12,ServiceNow,13,13,"Sr Staff Product Security Engineer, PSIRT; Security Software Engineer Intern","Kirkland, Washington, US; Mountain View, CALIFORNIA, US",https://jobs.smartrecruiters.com/servicenow
+Security,13,Zscaler,13,8,"Information Security Engineer; Principal Software Development Engineer, AI S","Santa Clara, California, USA; Crystal City, Virginia, USA",https://job-boards.greenhouse.io/zscaler
+Security,14,Wavestone,12,12,AI & Cybersecurity Consultant - Stage de fin ; Cybersecurity - Junior Consultant (H/F),"Brussels, Brussels Hoofdstedel; New York, NY, US",https://jobs.smartrecruiters.com/wavestone1
+Security,15,Experian,12,7,Information Security Specialist Lead; Information Security Analyst,"Heredia, Heredia, CR; Hyderabad, IN",https://jobs.smartrecruiters.com/experian
+Security,16,Sopra Steria,11,11,Cyber Security Senior Analyst; Cyber Security Analyst (Mitre Att&ck) - Comma,"Nieuwegein, UT, NL; Machelen, Vlaanderen, BE",https://jobs.smartrecruiters.com/SopraSteria1
+Security,17,NCS,11,7,"Senior Security Engineer (SIEM); Associate Engineer / Engineer (Network, Secur","Singapore, SG",https://jobs.smartrecruiters.com/NCS3
+Security,18,Dropbox,10,10,"Application Security Engineer; Security Engineer, IAM",Remote - US: Select locations; Remote - Mexico,https://job-boards.greenhouse.io/dropbox
+Security,19,Ebury,10,9,Information Security Manager; Internal Audit Manager - IT & Information Sec,Madrid; León,https://job-boards.greenhouse.io/ebury
+Security,20,Inetum,10,7,Cybersecurity Analyst (Blue Team N2) – On-sit; Cybersecurity Control Officer,"Lisbon, Lisbon, PT; Porto, Porto District, PT",https://jobs.smartrecruiters.com/inetum2
+Security,21,GuidePoint Security,10,5,AI Security Engineer - North Central region (; Application Security Engineer - North Central,Remote,https://job-boards.greenhouse.io/guidepointsecurity
+Security,22,Stripe,9,6,"Blockchain Security Engineer, Bridge; Engineering Manager, Security","Luxembourg; New York, New York; Seattle; S",https://job-boards.greenhouse.io/stripe
+Security,23,Airwallex,9,5,"Senior Software Engineer, AI Tooling, Informa; Senior Manager, Operations Strategy, Informat",AU - Melbourne; US - San Francisco,https://jobs.ashbyhq.com/airwallex
+Security,24,Capco,9,3,AI Security Engineer; Cybersecurity Vulnerability Management Lead,Canada - Toronto; India - Bengaluru,https://job-boards.greenhouse.io/capco
+Security,25,AbbVie,8,8,"Coordinator, Global Security Access Control A; Principal Data Engineer, Global Security","North Chicago, IL, US; Atlanta, GA, US",https://jobs.smartrecruiters.com/abbvie
+Recruiting,1,Bjak,47,47,Senior Talent Acquisition Specialist; Lead Recruiter (Corporate Functions),Malaysia; Indonesia,https://jobs.ashbyhq.com/bjakcareer
+Recruiting,2,SpaceX,33,17,"Recruiter, Go-To-Market (Starlink); Recruiter, High Volume Manufacturing (Starlin","Bastrop, TX; Redmond, WA",https://job-boards.greenhouse.io/spacex
+Recruiting,3,Anduril Industries,29,14,Emerging Talent Recruiter; Production Recruiter,"Costa Mesa, California, United; Boston, Massachusetts, United",https://job-boards.greenhouse.io/andurilindustries
+Recruiting,4,Carvana,15,4,Driver Recruiter; Lead Recruiter,"Tempe, AZ; Atlanta, GA",https://job-boards.greenhouse.io/carvana
+Recruiting,5,MongoDB,11,10,"Contract Technical Recruiter; Corporate Recruiter, Contract",United States; Gurugram,https://job-boards.greenhouse.io/mongodb
+Recruiting,6,Harvey,11,6,"Senior Technical Recruiter; Senior Business Recruiter, G&A",San Francisco; New York,https://jobs.ashbyhq.com/harvey
+Recruiting,7,Eurofins,10,10,Senior Corporate Recruiter; Corporate Recruiter,"Rijswijk, ZH, NL; Amsterdam, NH, NL",https://jobs.smartrecruiters.com/eurofins
+Recruiting,8,GitLab,10,6,"Contract Talent Acquisition Sourcer, Sales (A; Principal Executive Recruiter, GTM","Remote, United States; Remote, Australia; Remote, Sin",https://job-boards.greenhouse.io/gitlab
+Recruiting,9,Axon,10,2,"Corporate Recruiter; Senior Director, Talent Acquisition","Seattle, Washington, United St; Scottsdale, Arizona, United St",https://job-boards.greenhouse.io/axon
+Recruiting,10,Verkada,9,4,Global Sales Recruiter; Recruiter,"San Mateo, CA United States; New York City, NY United State",https://job-boards.greenhouse.io/verkada
+Recruiting,11,Brex,8,8,Senior Design Recruiter; Senior Product Recruiter,"New York, New York, United Sta; San Francisco, California, Uni",https://job-boards.greenhouse.io/brex
+Recruiting,12,Datadog,8,4,Executive Recruiter; Recruiter II,"Boston, Massachusetts, USA; Ne; Sydney, Australia",https://job-boards.greenhouse.io/datadog
+Recruiting,13,CapTech Consulting,8,4,Campus Recruiter; Technical Recruiter,"Reston, VA, US; Charlotte, NC, US",https://jobs.smartrecruiters.com/captechconsulting
+Recruiting,14,Next Level Exchange,8,3,Executive Recruiter - Robototics; Recruiter,"Solon, Ohio, United States; Remote job",https://srahiring.recruitee.com
+Recruiting,15,Anthropic,7,6,"Business Recruiter; Business Recruiter, London","San Francisco, CA; London, UK",https://job-boards.greenhouse.io/anthropic
+Recruiting,16,Delivery Hero,6,6,Head of Talent Acquisition; Talent Acquisition Specialist,"Barcelona, CT, ES; Istanbul, İstanbul, TR",https://jobs.smartrecruiters.com/deliveryhero
+Recruiting,17,ServiceNow,6,6,Early in Career Recruiter | APAC & EMEA; Copy of Sales Recruiter,"Hyderabad, IN; Nashville, Tennessee, US",https://jobs.smartrecruiters.com/servicenow
+Recruiting,18,Glean,6,6,Lead Technical GTM Recruiter; Sr. Technical GTM Recruiter,"Mountain View, CA; Nashville, TN",https://job-boards.greenhouse.io/gleanwork
+Recruiting,19,Rocket Lab Corporation,6,5,Senior Talent Acquisition Partner I; Talent Acquisition Partner,"Long Beach, CA; Middle River, MD",https://job-boards.greenhouse.io/rocketlab
+Recruiting,20,Stripe,6,5,"Core Recruiter (Fixed Term); GTM Recruiter, OpenRouter (Fixed Term)","SF, NYC, CHI, US-Remote; Chicago, Remote",https://job-boards.greenhouse.io/stripe
+Recruiting,21,aaff B.V.,6,5,Werkstudent campus recruiter,"Terneuzen, Zeeland, Nederland; Goes, Zeeland, Nederland",https://aaff.recruitee.com
+Recruiting,22,Interstates,6,5,Senior Recruiter - Construction & Field Leade,"Tulsa, OK; Omaha, NE",https://job-boards.greenhouse.io/interstates
+Recruiting,23,Allegis Global Solutions,6,5,Recruiter/Senior Recruiter (Fixed-Term Contra; Talent Acquisition Sourcing Specialist (Midsh,"Pasig, NCR, PH; Shanghai, Shanghai, CN",https://jobs.smartrecruiters.com/allegisglobalsolutions
+Recruiting,24,Mercor,6,5,Ops Recruiter; Technical Recruiter,"Mercor HQ, 181 Fremont Street; New York City",https://jobs.ashbyhq.com/mercor
+Recruiting,25,Verstela,6,5,Business Development Recruiter; Recruiter (Sales & Recruiting),"Broomfield, Colorado, United S; Richardson, Texas, United Stat",https://job-boards.greenhouse.io/verstela
+Software engineering,1,Bjak,306,306,Full Stack Engineer; Full Stack Software Engineer - AI Finance Age,United Kingdom; Indonesia,https://jobs.ashbyhq.com/bjakcareer
+Software engineering,2,SpaceX,193,156,Aerospace Software Engineer (Starfall); AI Security Software Engineer (Starshield),"Palo Alto, CA; Hawthorne, CA",https://job-boards.greenhouse.io/spacex
+Software engineering,3,Anduril Industries,108,62,"2027 Early Career Software Engineer; Chief Software Engineer, Space Ground Systems","Costa Mesa, California, United; Irvine, California, United Sta",https://job-boards.greenhouse.io/andurilindustries
+Software engineering,4,Elastic,88,58,Full Stack Technical Developer; Principal Software Engineer - Global UX - App,Spain; Greece,https://job-boards.greenhouse.io/elastic
+Software engineering,5,Affirm,87,41,"Analyst, Early Career (Full Stack); Analytics Lead, Full Stack",Remote Canada; Remote US,https://job-boards.greenhouse.io/affirm
+Software engineering,6,Miratech,76,42,"Full-Stack Engineer (React and Python); Full Stack Developer(React, Python & AWS)","Toronto, ON, CA; New York, NY, US",https://jobs.smartrecruiters.com/miratech1
+Software engineering,7,Okta,71,45,"Engineering Manager; Manager, Customer Identity, Security Engineer","Toronto, ON, Canada; Bengaluru, India",https://job-boards.greenhouse.io/okta
+Software engineering,8,Mozilla,68,36,"Contract Senior Software Engineer, Firefox; Contract Staff Software Engineer, Firefox",Remote Germany; Remote France,https://job-boards.greenhouse.io/mozilla
+Software engineering,9,Zscaler,59,38,Engineering Manager - Control Plane + Distrib; Manager – AI & Data Platform Engineering,"Bangalore, IND; Santa Clara, California, USA",https://job-boards.greenhouse.io/zscaler
+Software engineering,10,OpenAI,54,32,"Applied AI Engineering Manager, Startups | Gr; Manager, Forward Deployed Engineering - Londo","San Francisco; London, UK",https://jobs.ashbyhq.com/openai
+Software engineering,11,Roblox,53,26,Engineering Manager - Reliability Engineering; Principal Security Software Engineer - Identi,"San Mateo, CA, United States; Vancouver, British Columbia, C",https://job-boards.greenhouse.io/roblox
+Software engineering,12,Grab,52,35,"Senior Software Engineer; Senior Software Engineer, Mobile (Android)","Petaling Jaya, MY; Singapore, SG",https://jobs.smartrecruiters.com/grab
+Software engineering,13,Snowflake,52,27,Staff Software Engineer - Compiler & Spark Ru; Software Engineer Intern - Zurich (2027),US-WA-Bellevue; US-CA-Menlo Park,https://jobs.ashbyhq.com/snowflake
+Software engineering,14,MongoDB,47,31,"2027 - Software Engineering Intern, AMER; 2027 - Software Engineer Intern, Dublin - 6 M","Dublin, Ireland; New York City",https://job-boards.greenhouse.io/mongodb
+Software engineering,15,Stripe,47,24,"Backend / API Engineer, Radar; Backend Engineer, Internationalisation",N/A; Dublin,https://job-boards.greenhouse.io/stripe
+Software engineering,16,CBRE HV,46,22,HVAC Mobile Engineer; Mobile Engineer,"Chicago, US; Fort Lauderdale, US",https://jobs.smartrecruiters.com/CBRE-HV
+Software engineering,17,Wise,45,28,Senior Backend Engineer II - Send Experience; Senior iOS Engineer II - Account Mobile,"London, GB; Tallinn, EE",https://jobs.smartrecruiters.com/Wise
+Software engineering,18,Airwallex,44,21,"Senior Software Engineer, Global Payments; Senior Software Engineer, Machine Learning Pl",SG - Singapore; US - Seattle,https://jobs.ashbyhq.com/airwallex
+Software engineering,19,Wayve,43,6,"Senior Software Engineer - Runtime Platform, ; Software Engineer, Embedded Automotive Platfo","Sunnyvale, California USA; London, United Kingdom",https://jobs.ashbyhq.com/wayve
+Software engineering,20,ServiceNow,40,40,Staff Software Engineer; Software Engineer (Go & Kubernetes),"Santa Clara, CALIFORNIA, US; Santa Clara, California, US",https://jobs.smartrecruiters.com/servicenow
+Software engineering,21,Braze,40,19,"Intern, Software Engineering; Senior Engineering Manager, Messaging Experie",New York City; Toronto,https://job-boards.greenhouse.io/braze
+Software engineering,22,Renesas Electronics,36,32,Staff DSP Software Engineer; Sr Software Engineer – Backend,"Wroclaw, PL; Bengaluru, KA, IN",https://jobs.smartrecruiters.com/renesaselectronics
+Software engineering,23,Databricks,36,25,Engineering Manager - Notebook Dataplane; Forward Deployed Software Engineering Manager,"London, United Kingdom; Mountain View, California",https://job-boards.greenhouse.io/databricks
+Software engineering,24,Rivian and Volkswagen Group Technologies,36,17,Staff Software Systems Engineer; Senior Staff Software Engineer - AI Platform,"Palo Alto, California; Vancouver, British Columbia",https://jobs.ashbyhq.com/rivianvw.tech
+Software engineering,25,Toast,35,23,Android Software Engineer; Engineering Manager II,"Dublin, Ireland; Remote, US",https://job-boards.greenhouse.io/toast
+AI / ML,1,Bjak,457,457,Full Stack Software Engineer - AI Finance Age; Applied AI Engineer - AI Finance Agent,United Kingdom; Indonesia,https://jobs.ashbyhq.com/bjakcareer
+AI / ML,2,Anduril Industries,61,36,"2027 Machine Learning Engineer Intern; Airworthiness Engineer, Rotary Aircraft","Costa Mesa, California, United; Irvine, California, United Sta",https://job-boards.greenhouse.io/andurilindustries
+AI / ML,3,OpenAI,57,36,Forward Deployed Engineer - Dublin; Forward Deployed Engineer - Paris,"San Francisco; London, UK",https://jobs.ashbyhq.com/openai
+AI / ML,4,SAP IT Business Systeme,40,40,Senior Machine Learning Engineer; Machine Learning Engineer Specialist,"Budapest, HU; Sofia, BG",https://jobs.smartrecruiters.com/SAPITBusinessSysteme
+AI / ML,5,Anthropic,38,21,"Applied AI Architect; Applied AI Architect, Beneficial Deployment","San Francisco, CA; Bangalore, India",https://job-boards.greenhouse.io/anthropic
+AI / ML,6,SpaceX,37,30,AI Security Software Engineer (Starshield); AI Software Engineer (Vehicle Engineering),"Bastrop, TX; Palo Alto, CA",https://job-boards.greenhouse.io/spacex
+AI / ML,7,Databricks,34,17,AI Automation Engineer; AI Forward Deployed Engineer,"London, United Kingdom; Munich, Germany",https://job-boards.greenhouse.io/databricks
+AI / ML,8,ServiceNow,31,31,"Staff Software Engineer, AI Native Engineerin; Senior AI Platform Engineer","Santa Clara, California, US; Santa Clara, CALIFORNIA, US",https://jobs.smartrecruiters.com/servicenow
+AI / ML,9,Sia,30,28,Applied AI Engineer; Forward Deployed Engineer,"Brussels, BE; Amsterdam, NH, NL",https://jobs.smartrecruiters.com/sia
+AI / ML,10,Celonis,29,23,AI & Management Consulting Intern (Value Engi; Applied AI Value Consultant,"Munich, Germany; Madrid, Spain",https://job-boards.greenhouse.io/celonis
+AI / ML,11,LinkedIn Job Wrapping,28,26,AI applied Engineer; AI Applied Engineer,"135 W 26th Street, New York, N; Montréal, Quebec, Canada",https://job-boards.greenhouse.io/artefactlinkedin
+AI / ML,12,Wayve,28,2,"Staff Machine Learning Engineer, Data Curatio; Software Engineer, AI Libraries","Sunnyvale, California USA; London, United Kingdom",https://jobs.ashbyhq.com/wayve
+AI / ML,13,IFS,24,13,Principal AI Engineer - Aerospace & Defense; Fullstack AI Engineer (Staff) - IFS Logistics,"Staines-upon-Thames, England, ; Colombo, Western Province, LK",https://jobs.smartrecruiters.com/ifs1
+AI / ML,14,Clera,22,22,"Forward Deployed Engineer; Forward Deployed Engineer, Robotics",San Francisco; New York,https://jobs.ashbyhq.com/clera
+AI / ML,15,monday.com,22,11,"Manager, Forward Deployed Consulting; Senior AI Solution Engineer",Tel Aviv; London,https://jobs.ashbyhq.com/monday.com
+AI / ML,16,Devoteam,20,7,Google Cloud AI Engineer; AI Engineer (GenAI / LLM / Agentic) - H/F,"Levallois-Perret, IDF, FR; Madrid, MD, ES",https://jobs.smartrecruiters.com/devoteam
+AI / ML,17,DoorDash USA,19,4,Electrical Engineer - DoorDash Air; GeoSpatial Engineer - DoorDash Air,"San Francisco, CA; San Francisco, CA; Sunnyvale,",https://job-boards.greenhouse.io/doordashusa
+AI / ML,18,Capco,18,13,AI Engineer; AI Engineer - All Levels,Canada - Toronto; India - Bengaluru,https://job-boards.greenhouse.io/capco
+AI / ML,19,Felix,17,11,Senior Full Stack Engineer (Buenos Aires); Machine Learning Data Engineer (LLM & Generat,"Buenos Aires, Argentina; New York, United States",https://jobs.gem.com/felix
+AI / ML,20,deCircle,17,0,"Citizen - Head of Product, Applied AI; Context - Forward Deployed Engineer","New York, New York, United Sta; San Francisco, California, Uni",https://decircletalentpartner.recruitee.com
+AI / ML,21,Zscaler,16,14,AI Engineer; Manager – AI & Data Platform Engineering,"Zagreb, HRV; Remote - USA; Santa Clara, Cal",https://job-boards.greenhouse.io/zscaler
+AI / ML,22,"Huawei Technologies Canada Co., Ltd.",16,10,Engineer - AI-Driven Software & Automation; Staff Engineer - AI Security,"Vancouver, British Columbia, C; Markham, Ontario, Canada",https://huaweicanada.recruitee.com
+AI / ML,23,Snowflake,16,8,"Senior AI/ML Architect, Applied Field Enginee; Staff Software Engineer, Cortex AI Functions",US-CA-Menlo Park; US-WA-Bellevue,https://jobs.ashbyhq.com/snowflake
+AI / ML,24,Aptura,16,2,Investment Banking AI Research Contributor; Private Equity AI Research Contributor,Global,https://jobs.ashbyhq.com/aptura
+AI / ML,25,Renesas Electronics,15,7,Senior/Staff Embedded Robotics AI Engineer – ; Staff Engineer Physical AI Systems,"Ottawa, CA; Suzhou, Jiangsu, CN",https://jobs.smartrecruiters.com/renesaselectronics
