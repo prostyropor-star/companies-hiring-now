@@ -59,6 +59,10 @@ Each page shows the top companies. Full spreadsheets with every company, open-ro
 - [Top hiring companies: US, UK, Germany (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/top-hiring-companies-us-uk-germany-dec-2026): top 100 employers per country by open roles
 - [Companies hiring software engineers (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/companies-hiring-software-engineers-dec-2026): 300 companies
 
+- [Top hiring companies in Europe (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/top-hiring-companies-in-europe-dec-2026): top 25 x 9 EU countries
+- [Hiring companies Canada, Australia, India (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/hiring-companies-canada-australia-india-dec-2026)
+- [Top hiring companies in 10 countries (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/top-hiring-companies-in-10-countries-dec-2026): Austria, Switzerland, Singapore, Brazil, Mexico and more ([CSV](data/ten-countries-top-hiring-companies-dec-2026.csv))
+
 December offer: code **DEC20** takes 20% off any full list.
 
 ## Method
