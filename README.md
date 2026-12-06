@@ -53,6 +53,14 @@ Each page shows the top companies. Full spreadsheets with every company, open-ro
 - [Free sample](https://prostyropor.gumroad.com/l/hcuhtt)
 - [All roles (2,921 companies)](https://prostyropor.gumroad.com/l/hzgeh) · [US](https://prostyropor.gumroad.com/l/vsamf) · [UK](https://prostyropor.gumroad.com/l/dfzrnh) · [DACH](https://prostyropor.gumroad.com/l/aauyd) · [AI](https://prostyropor.gumroad.com/l/kymfe) · [Software](https://prostyropor.gumroad.com/l/aedhfg) · [SDR](https://prostyropor.gumroad.com/l/ksgzu) · [Customer Success](https://prostyropor.gumroad.com/l/sbwdov) · [Remote US](https://prostyropor.gumroad.com/l/nsuoiv)
 
+## Get this data live via API (Apify)
+
+Need fresh data for your own keywords, locations or companies instead of the monthly snapshot? Run the scrapers yourself on Apify (pay per result, free trial credit):
+
+- [Career Site Jobs Scraper](https://apify.com/mistlike_potato/career-site-jobs-scraper): live job postings from 30,000+ company career sites (Greenhouse, Lever, Ashby, SmartRecruiters, Personio, Recruitee, Breezy and more), filter by keyword, location, remote, posted date. $3 per 1,000 jobs.
+- [Hiring Signals – Companies Hiring for Any Role](https://apify.com/mistlike_potato/hiring-signals-companies-hiring): one row per company hiring for the roles you sell into, for B2B lead generation.
+- [Company ATS Detector](https://apify.com/mistlike_potato/company-ats-detector): which hiring platform a company uses.
+
 ## Open datasets (free, Kaggle)
 - [US companies hiring remote (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/us-companies-hiring-remote-dec-2026): top 150 by open remote roles
 - [Companies hiring AI & ML engineers (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/companies-hiring-ai-and-ml-engineers-dec-2026): top 150 by open AI/ML roles
