@@ -67,6 +67,8 @@ Each page shows the top companies. Full spreadsheets with every company, open-ro
 
 - [Companies hiring in 16 US cities (Dec 2026)](https://www.kaggle.com/datasets/prostyropordata/companies-hiring-in-16-us-cities-dec-2026): top 20 x New York, SF, Seattle, Boston, Chicago, Austin and more ([CSV](data/us-cities-top-hiring-companies-dec-2026.csv))
 
+- [Companies using Greenhouse, Lever, Ashby and 7 more ATS (2026)](https://www.kaggle.com/datasets/prostyropordata/companies-using-greenhouse-lever-ashby-2026): top 100 per hiring platform ([CSV](data/companies-by-ats-2026.csv))
+
 December offer: code **DEC20** takes 20% off any full list.
 
 ## Method
